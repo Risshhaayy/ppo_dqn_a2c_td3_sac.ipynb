@@ -12,3 +12,4 @@ Reward function r(s, a, s′): Reward is an incentive for an agent to learn a be
 Market environment: 30 consituent stocks of Dow Jones Industrial Average (DJIA) index. Accessed at the starting date of the testing period.
 
 The data for this case study is obtained from Yahoo Finance API. The data contains Open-High-Low-Close price and volume.
+
